@@ -41,7 +41,7 @@ public class AllowedActionsTests
     
     [Theory]
     [MemberData(nameof(ActionRules))]
-    public void Action_ShouldBeAvailableOnlyFor2(
+    public void Action_ShouldBeAvailableOnlyFor(
         Action action,
         CardType[] allowedCardTypes,
         CardStatus[] allowedCardStatusesIfPinSet,
